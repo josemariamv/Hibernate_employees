@@ -18,6 +18,7 @@ public class Main {
 
 		EntityManagerFactory emf = Persistence.createEntityManagerFactory("clasePU");
 		EntityManager em = emf.createEntityManager();
+		System.out.println("Vamos allá!");
 
 		try {
 
